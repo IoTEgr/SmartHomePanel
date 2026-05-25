@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-FileCopyrightText: 2017-2021 Bartosz Golaszewski <bartekgola@gmail.com>
+
+prefix=/usr
+exec_prefix=${prefix}
+libdir=${prefix}/lib/aarch64-linux-gnu
+includedir=${prefix}/include
+
+Name: libgpiodcxx
+Description: C++ bindings for libgpiod
+URL: https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/
+Version: 2.2.3
+Libs: -L${libdir} -lgpiodcxx
+Cflags: -I${includedir}

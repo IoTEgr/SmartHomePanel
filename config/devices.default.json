@@ -1,0 +1,7 @@
+[
+  {"type": "relay", "id": "relay1", "name": "客厅插座", "line": 70},
+  {"type": "light", "id": "light1", "name": "卧室灯", "line": 75},
+  {"type": "light_sensor", "id": "ls1", "name": "玄关光敏 ADC0", "adcChannel": 0},
+  {"type": "window", "id": "win1", "name": "阳台舵机 PWM3", "pwmChannel": 3},
+  {"type": "mqtt", "id": "mqtt_fan", "name": "阿里云风扇", "topic": "fan"}
+]
